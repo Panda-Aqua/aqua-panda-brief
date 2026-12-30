@@ -1,0 +1,19 @@
+{
+  "name": "The Aqua Panda Brief",
+  "logo": "Logo_Art/Aqua Panda.jpeg",
+  "logo_alt": "Aqua Panda, a pixel-art red panda in a teal scarf holding a water bottle",
+  "colors": {
+    "background": "#B1EBDE",
+    "card": "#FFF6E6",
+    "panel": "#CDF3E0",
+    "accent": "#F58A4B",
+    "link": "#17605F",
+    "text": "#4A2020"
+  },
+  "fonts": {
+    "heading": "'Trebuchet MS', Verdana, Arial, sans-serif",
+    "body": "Verdana, Arial, Helvetica, sans-serif"
+  },
+  "voice": "Friendly, curious and clear. Light water or panda touches are fine, but never at the expense of facts.",
+  "infographic_style": "Style: cute, polished pixel art matching the reference image. Include the same red panda character from the reference image (orange fur, cream face markings, striped tail, teal knitted scarf) as a friendly guide, smaller than the information itself. Palette: mint #B1EBDE background, cream #FFF6E6 panels, orange #F58A4B accents, deep teal #17605F details, dark brown #4A2020 text. Clean infographic layout with generous spacing. Text must be large, legible and spelled exactly as given. Show only the text and numbers given above: no extra words, numbers, logos or watermarks."
+}
